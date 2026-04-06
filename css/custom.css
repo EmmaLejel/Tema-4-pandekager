@@ -1,17 +1,17 @@
 :root {
   /* Background color */
-  --color-bg: #cfceca;
+  --color-bg: #f7e8d0;
 
   /* Header background color */
-  --color-head-bg: #625e5c;
+  --color-head-bg: #9e0d0d;
 
   /* Logotype */
-  --color-logotype-bg: #2a2828;
+  --color-logotype-bg: #580707;
   --color-text-logotype: #c1bfb8;
   --font-logotype-size: 1rem;
 
   /* Global menu */
-  --color-menu-bg: #5a5b5e;
+  --color-menu-bg: #9e0d0d;
   /* Links */
   --color-link-bg: #78766e;
   --color-link-hover: #fff;
